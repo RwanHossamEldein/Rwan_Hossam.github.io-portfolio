@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { GraduationCap } from "lucide-react";
-import Lottie from "lottie-react";
+import LottieAnimation from "./LottieAnimation";
 import SectionWrapper from "./SectionWrapper";
 import educationAnim from "@/assets/lottie/education.json";
 
@@ -20,7 +20,7 @@ const EducationSection = () => (
         transition={{ duration: 0.5 }}
       >
         <div className="shrink-0 w-32 h-32">
-          <Lottie animationData={educationAnim} loop />
+          <LottieAnimation animationData={educationAnim} loop />
         </div>
         <div className="text-center sm:text-left">
           <div className="flex items-center gap-2 justify-center sm:justify-start mb-2">

@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Award, ExternalLink, Atom } from "lucide-react";
-import Lottie from "lottie-react";
+import LottieAnimation from "./LottieAnimation";
 import SectionWrapper from "./SectionWrapper";
 import achievementsAnim from "@/assets/lottie/achievements.json";
 
@@ -25,7 +25,7 @@ const AchievementsSection = () => (
     <div className="container mx-auto px-6">
       <div className="flex flex-col items-center mb-12">
         <div className="w-20 h-20 mb-4">
-          <Lottie animationData={achievementsAnim} loop />
+          <LottieAnimation animationData={achievementsAnim} loop />
         </div>
         <h2 className="text-3xl sm:text-4xl font-bold text-center mb-4">
           Achievements & <span className="neon-text">Certifications</span>

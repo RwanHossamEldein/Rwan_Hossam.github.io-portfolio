@@ -12,7 +12,7 @@ const GooglePlayIcon = ({ className }: { className?: string }) => (
   </svg>
 );
 import { X, Package } from "lucide-react";
-import Lottie from "lottie-react";
+import LottieAnimation from "./LottieAnimation";
 import SectionWrapper from "./SectionWrapper";
 import projectsAnim from "@/assets/lottie/projects.json";
 
@@ -65,7 +65,7 @@ const ProjectsSection = () => {
       <div className="container mx-auto px-6">
         <div className="flex flex-col items-center mb-10">
           <div className="w-20 h-20 mb-4">
-            <Lottie animationData={projectsAnim} loop />
+            <LottieAnimation animationData={projectsAnim} loop />
           </div>
           <h2 className="text-3xl sm:text-4xl font-bold text-center mb-4">
             My <span className="neon-text">Projects</span>

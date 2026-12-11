@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import Lottie from "lottie-react";
+import LottieAnimation from "./LottieAnimation";
 import SectionWrapper from "./SectionWrapper";
 import skillsAnim from "@/assets/lottie/skills.json";
 
@@ -16,7 +16,7 @@ const SkillsSection = () => (
     <div className="container mx-auto px-6">
       <div className="flex flex-col items-center mb-12">
         <div className="w-20 h-20 mb-4">
-          <Lottie animationData={skillsAnim} loop />
+          <LottieAnimation animationData={skillsAnim} loop />
         </div>
         <h2 className="text-3xl sm:text-4xl font-bold text-center mb-4">
           My <span className="neon-text">Skills</span>

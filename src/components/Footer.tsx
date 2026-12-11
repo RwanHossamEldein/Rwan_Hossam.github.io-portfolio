@@ -1,6 +1,6 @@
 import { Github, Linkedin, Mail } from "lucide-react";
 import { motion } from "framer-motion";
-import Lottie from "lottie-react";
+import LottieAnimation from "./LottieAnimation";
 import thankyouAnimation from "@/assets/lottie/thankyou.json";
 
 const MediumIcon = ({ className }: { className?: string }) => (
@@ -20,7 +20,7 @@ const Footer = () => (
   <footer className="relative border-t border-border py-24">
     <div className="container mx-auto px-6 text-center">
       <div className="w-40 h-40 mx-auto mb-6">
-        <Lottie animationData={thankyouAnimation} loop autoplay />
+        <LottieAnimation animationData={thankyouAnimation} loop autoplay />
       </div>
       <motion.p
         className="text-3xl sm:text-4xl font-bold mb-4"
